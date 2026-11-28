@@ -309,18 +309,6 @@
      }
     },
     {
-     "amount": 1,
-     "key": {
-      "stack": {
-       "item": "minecraft:wooden_pickaxe",
-       "tag": {
-        "Damage": 0
-       }
-      },
-      "type": "beyonddimensions:stack_type/item"
-     }
-    },
-    {
      "amount": 28,
      "key": {
       "stack": {
@@ -376,18 +364,6 @@
      "key": {
       "stack": {
        "item": "minecraft:wheat_seeds"
-      },
-      "type": "beyonddimensions:stack_type/item"
-     }
-    },
-    {
-     "amount": 1,
-     "key": {
-      "stack": {
-       "item": "magistuarmory:rusted_bastardsword",
-       "tag": {
-        "Damage": 0
-       }
       },
       "type": "beyonddimensions:stack_type/item"
      }
@@ -467,7 +443,7 @@
      }
     },
     {
-     "amount": 24,
+     "amount": 23,
      "key": {
       "stack": {
        "item": "minecraft:crossbow",
@@ -4824,7 +4800,7 @@
      }
     },
     {
-     "amount": 585,
+     "amount": 586,
      "key": {
       "stack": {
        "item": "beyonddimensions:shattered_space_time_crystallization"
@@ -5242,18 +5218,6 @@
      }
     },
     {
-     "amount": 7,
-     "key": {
-      "stack": {
-       "item": "minecraft:tipped_arrow",
-       "tag": {
-        "Potion": "minecraft:harming"
-       }
-      },
-      "type": "beyonddimensions:stack_type/item"
-     }
-    },
-    {
      "amount": 3,
      "key": {
       "stack": {
@@ -5390,24 +5354,6 @@
          {
           "id": "minecraft:projectile_protection",
           "lvl": 4
-         }
-        ]
-       }
-      },
-      "type": "beyonddimensions:stack_type/item"
-     }
-    },
-    {
-     "amount": 1,
-     "key": {
-      "stack": {
-       "item": "minecraft:bow",
-       "tag": {
-        "Damage": 0,
-        "Enchantments": [
-         {
-          "id": "minecraft:power",
-          "lvl": 2
          }
         ]
        }
@@ -6468,18 +6414,6 @@
      "key": {
       "stack": {
        "item": "minecraft:chiseled_polished_blackstone"
-      },
-      "type": "beyonddimensions:stack_type/item"
-     }
-    },
-    {
-     "amount": 6,
-     "key": {
-      "stack": {
-       "item": "minecraft:tipped_arrow",
-       "tag": {
-        "Potion": "minecraft:poison"
-       }
       },
       "type": "beyonddimensions:stack_type/item"
      }
@@ -7612,7 +7546,7 @@
      }
     },
     {
-     "amount": 25,
+     "amount": 18,
      "key": {
       "stack": {
        "item": "minecraft:spectral_arrow"

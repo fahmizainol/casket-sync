@@ -1,5 +1,37 @@
 {
  "AbsorptionAmount": 0.0,
+ "ActiveEffects": [
+  {
+   "Ambient": 0,
+   "Amplifier": 2,
+   "CurativeItems": [
+    {
+     "Count": 1,
+     "id": "minecraft:milk_bucket"
+    }
+   ],
+   "Duration": 170,
+   "Id": 57,
+   "ShowIcon": 1,
+   "ShowParticles": 0,
+   "forge:id": "dodge_parry_reward:stamina_boost"
+  },
+  {
+   "Ambient": 0,
+   "Amplifier": 7,
+   "CurativeItems": [
+    {
+     "Count": 1,
+     "id": "minecraft:milk_bucket"
+    }
+   ],
+   "Duration": 370,
+   "Id": 21,
+   "ShowIcon": 1,
+   "ShowParticles": 0,
+   "forge:id": "minecraft:health_boost"
+  }
+ ],
  "Air": 300,
  "Attributes": [
   {
@@ -58,6 +90,18 @@
       -1736463453
      ],
      "UUID_str": "99fa0537-90b9-481a-bc76-4650987faba3"
+    },
+    {
+     "Amount": 32.0,
+     "Name": "effect.minecraft.health_boost 7",
+     "Operation": 0,
+     "UUID": [
+      1567558562,
+      294012588,
+      -1198078436,
+      1559140812
+     ],
+     "UUID_str": "5d6f0ba2-1186-46ac-b896-c61c5cee99cc"
     }
    ],
    "Name": "minecraft:generic.max_health"
@@ -65,6 +109,10 @@
   {
    "Base": 0.0,
    "Name": "attributeslib:dodge_chance"
+  },
+  {
+   "Base": 4.0,
+   "Name": "epicfight:offhand_attack_speed"
   },
   {
    "Base": 0.0,
@@ -134,6 +182,18 @@
       1450744508
      ],
      "UUID_str": "11451419-1981-0234-1234-123456789abc"
+    },
+    {
+     "Amount": 9.0,
+     "Name": "effect.dodge_parry_reward.stamina_boost 2",
+     "Operation": 0,
+     "UUID": [
+      1567558562,
+      289739948,
+      -1198078436,
+      1559140812
+     ],
+     "UUID_str": "5d6f0ba2-1145-14ac-b896-c61c5cee99cc"
     }
    ],
    "Name": "epicfight:staminar"
@@ -162,7 +222,7 @@
  "CanUpdate": 1,
  "CitadelData": {},
  "DataVersion": 3465,
- "DeathTime": 52,
+ "DeathTime": 88,
  "Dimension": "wraithon:sanctum_of_the_wraithon",
  "EnderItems": [],
  "FallDistance": 0.0,
@@ -533,12 +593,15 @@
     }
    ]
   },
-  "efn:original_skill_memory": {},
+  "efn:original_skill_memory": {
+   "DODGE": "efn:efn_dodge",
+   "GUARD": "efn:efn_parry"
+  },
   "epicfight:skill_cap": {
-   "dodge": "efn:efn_dodge",
+   "dodge": "efn:murasama_dodge",
    "efn_sekiro": "efn:mortal_blade",
    "efn_zansetsu": "efn:zansetsu",
-   "guard": "efn:efn_parry",
+   "guard": "efn:murasama_parry",
    "judgmentcut_end": "efn:judgementcutend",
    "learned:dodge": {
     "0": "efn:efn_dodge",
@@ -5170,33 +5233,47 @@
    "uniqueaccessories:rose_of_temptation": 1,
    "uniqueaccessories:shiny_stone": 1
   },
+  "ua_rs_active_until": 3524482,
   "ua_rs_bonus": 0.0,
   "ua_rs_continuous": 0,
-  "ua_tabi_last_dash": 3519576
+  "ua_tabi_last_dash": 3523594
  },
  "Health": 0.0,
- "HurtByTimestamp": 1652,
+ "HurtByTimestamp": 5825,
  "HurtTime": 0,
  "Inventory": [
   {
    "Count": 1,
    "Slot": 0,
-   "id": "cataclysm:the_annihilator",
+   "id": "efn:hf_murasama",
    "tag": {
     "Enchantments": [
+     {
+      "id": "minecraft:looting",
+      "lvl": 3
+     },
      {
       "id": "minecraft:sharpness",
       "lvl": 5
      },
      {
-      "id": "minecraft:knockback",
-      "lvl": 2
-     },
-     {
-      "id": "minecraft:looting",
+      "id": "minecraft:sweeping",
       "lvl": 3
      }
-    ]
+    ],
+    "irons_spellbooks:spell_container": {
+     "data": [
+      {
+       "id": "irons_spellbooks:thunderstorm",
+       "index": 0,
+       "level": 4
+      }
+     ],
+     "maxSpells": 1,
+     "mustEquip": 0,
+     "spellWheel": 1
+    },
+    "murasama_sheath": 0
    }
   },
   {
@@ -5262,6 +5339,19 @@
    }
   },
   {
+   "Count": 4,
+   "Slot": 8,
+   "id": "minecraft:spectral_arrow"
+  },
+  {
+   "Count": 1,
+   "Slot": 9,
+   "id": "minecraft:tipped_arrow",
+   "tag": {
+    "Potion": "minecraft:harming"
+   }
+  },
+  {
    "Count": 3,
    "Slot": 10,
    "id": "minecraft:arrow"
@@ -5301,35 +5391,22 @@
   {
    "Count": 1,
    "Slot": 19,
-   "id": "efn:hf_murasama",
+   "id": "cataclysm:the_annihilator",
    "tag": {
     "Enchantments": [
-     {
-      "id": "minecraft:looting",
-      "lvl": 3
-     },
      {
       "id": "minecraft:sharpness",
       "lvl": 5
      },
      {
-      "id": "minecraft:sweeping",
+      "id": "minecraft:knockback",
+      "lvl": 2
+     },
+     {
+      "id": "minecraft:looting",
       "lvl": 3
      }
-    ],
-    "irons_spellbooks:spell_container": {
-     "data": [
-      {
-       "id": "irons_spellbooks:thunderstorm",
-       "index": 0,
-       "level": 4
-      }
-     ],
-     "maxSpells": 1,
-     "mustEquip": 0,
-     "spellWheel": 1
-    },
-    "murasama_sheath": 0
+    ]
    }
   },
   {
@@ -5425,9 +5502,9 @@
  "LastDeathLocation": {
   "dimension": "wraithon:sanctum_of_the_wraithon",
   "pos": [
-   169,
+   181,
    7,
-   278
+   270
   ]
  },
  "Motion": [
@@ -5438,12 +5515,12 @@
  "OnGround": 1,
  "PortalCooldown": 0,
  "Pos": [
-  171.164,
+  182.406,
   7.0,
-  278.0913
+  269.4341
  ],
  "Rotation": [
-  92.7146,
+  53.491,
   0.0
  ],
  "Score": 12488,
@@ -5478,14 +5555,21 @@
   "mayfly": 0,
   "walkSpeed": 0.1
  },
- "foodExhaustionLevel": 0.387,
+ "foodExhaustionLevel": 1.573,
  "foodLevel": 10,
  "foodSaturationLevel": 1.0,
  "foodTickTimer": 0,
  "irons_spellbooks:magic_data": {
-  "castingEquipmentSlot": "",
+  "castingEquipmentSlot": "mainhand",
   "castingSpellId": "",
   "castingSpellLevel": 0,
+  "cooldowns": [
+   {
+    "cdr": 1173,
+    "id": "irons_spellbooks:thunderstorm",
+    "scd": 4800
+   }
+  ],
   "evasionHitsRemaining": 0.0,
   "heartStopAccumulatedDamage": 0.0,
   "isCasting": 0,
@@ -14973,7 +15057,7 @@
  "seenCredits": 0,
  "warden_spawn_tracker": {
   "cooldown_ticks": 0,
-  "ticks_since_last_warning": 9304,
+  "ticks_since_last_warning": 3165,
   "warning_level": 0
  }
 }
