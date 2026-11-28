@@ -3,7 +3,7 @@
 	fly: false
 	god: false
 	nick: ""
-	last_seen: { dim: "minecraft:overworld", x: 253, y: 63, z: -1774, time: 1795863256948L, xRot: 40.544994f, yRot: -154.3352f }
+	last_seen: { dim: "tcrcore:real", x: 0, y: 64, z: 0, time: 1795886114556L, xRot: 35.34813f, yRot: 67.30048f }
 	recording: "none"
 	teleport_history: [
 		{ dim: "wraithon:sanctum_of_the_wraithon", x: 151, y: 7, z: 296, time: 1795884798839L }

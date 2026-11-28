@@ -898,7 +898,7 @@
      }
     },
     {
-     "amount": 598,
+     "amount": 599,
      "key": {
       "stack": {
        "item": "beyonddimensions:shattered_space_time_crystallization"
@@ -3480,6 +3480,6 @@
     }
    ]
   },
-  "currentTime": 7436
+  "currentTime": 7479
  }
 }
