@@ -25,10 +25,6 @@
    "Name": "minecraft:generic.attack_speed"
   },
   {
-   "Base": 0.0,
-   "Name": "epicfight:armor_negation"
-  },
-  {
    "Base": 0.05,
    "Name": "attributeslib:crit_chance"
   },
@@ -71,6 +67,10 @@
    "Name": "minecraft:generic.knockback_resistance"
   },
   {
+   "Base": 1.0,
+   "Name": "attributeslib:draw_speed"
+  },
+  {
    "Base": 0.0,
    "Name": "epicfight:stun_armor"
   },
@@ -81,10 +81,6 @@
   {
    "Base": 40.0,
    "Name": "epicfight:weight"
-  },
-  {
-   "Base": 3.0,
-   "Name": "forge:entity_reach"
   },
   {
    "Base": 0.08,
@@ -145,10 +141,6 @@
   {
    "Base": 0.0,
    "Name": "attributeslib:creative_flight"
-  },
-  {
-   "Base": 1.0,
-   "Name": "epicfight:max_strikes"
   }
  ],
  "BalmData": {},
@@ -529,11 +521,9 @@
     }
    ]
   },
-  "efn:original_skill_memory": {
-   "DODGE": "efn:efn_dodge"
-  },
+  "efn:original_skill_memory": {},
   "epicfight:skill_cap": {
-   "dodge": "efn:yamato_step",
+   "dodge": "efn:efn_dodge",
    "efn_sekiro": "efn:mortal_blade",
    "efn_zansetsu": "efn:zansetsu",
    "guard": "efn:efn_parry",
@@ -1255,7 +1245,7 @@
   "invincible:invincible_entity": {},
   "invincible:invincible_player": {
    "currentDataNodeId": 1,
-   "currentLogicNodeId": 42
+   "currentLogicNodeId": 142
   },
   "lost_aether_content:player_capability": {
    "InKingFight": 0,
@@ -5167,51 +5157,24 @@
    "uniqueaccessories:rose_of_temptation": 1,
    "uniqueaccessories:shiny_stone": 1
   },
+  "ua_rs_active_until": 3584092,
   "ua_rs_bonus": 0.0,
-  "ua_rs_continuous": 0
+  "ua_rs_continuous": 0,
+  "ua_tabi_last_dash": 3585685
  },
- "Health": 44.0,
- "HurtByTimestamp": 0,
+ "Health": 28.3015,
+ "HurtByTimestamp": 1376,
  "HurtTime": 0,
  "Inventory": [
   {
    "Count": 1,
    "Slot": 0,
-   "id": "efn:yamato_dmc_in_sheath",
-   "tag": {
-    "Enchantments": [
-     {
-      "id": "efn:yamato_guard",
-      "lvl": 1
-     },
-     {
-      "id": "efn:yamato_summoned_sword",
-      "lvl": 1
-     },
-     {
-      "id": "efn:yamato_doppelganger",
-      "lvl": 1
-     }
-    ],
-    "RepairCost": 7,
-    "TotalDamage": 622.6492
-   }
+   "id": "cataclysm:cursed_bow"
   },
   {
-   "Count": 1,
+   "Count": 64,
    "Slot": 1,
-   "id": "minecraft:crossbow",
-   "tag": {
-    "Charged": 0,
-    "ChargedProjectiles": [],
-    "Damage": 0,
-    "Enchantments": [
-     {
-      "id": "minecraft:piercing",
-      "lvl": 1
-     }
-    ]
-   }
+   "id": "minecraft:arrow"
   },
   {
    "Count": 1,
@@ -5260,6 +5223,57 @@
   {
    "Count": 1,
    "Slot": 9,
+   "id": "efn:yamato_dmc_in_sheath",
+   "tag": {
+    "Enchantments": [
+     {
+      "id": "efn:yamato_guard",
+      "lvl": 1
+     },
+     {
+      "id": "efn:yamato_summoned_sword",
+      "lvl": 1
+     },
+     {
+      "id": "efn:yamato_doppelganger",
+      "lvl": 1
+     }
+    ],
+    "RepairCost": 7,
+    "TotalDamage": 622.6492
+   }
+  },
+  {
+   "Count": 64,
+   "Slot": 10,
+   "id": "minecraft:arrow"
+  },
+  {
+   "Count": 1,
+   "Slot": 11,
+   "id": "magistuarmory:rustedchainmail_boots",
+   "tag": {
+    "Damage": 0
+   }
+  },
+  {
+   "Count": 2,
+   "Slot": 12,
+   "id": "cataclysm:strange_key"
+  },
+  {
+   "Count": 1,
+   "Slot": 13,
+   "id": "minecraft:spectral_arrow"
+  },
+  {
+   "Count": 1,
+   "Slot": 14,
+   "id": "tcrcore:retracement_stone"
+  },
+  {
+   "Count": 1,
+   "Slot": 15,
    "id": "efn:hf_murasama",
    "tag": {
     "Enchantments": [
@@ -5292,34 +5306,6 @@
    }
   },
   {
-   "Count": 3,
-   "Slot": 10,
-   "id": "minecraft:arrow"
-  },
-  {
-   "Count": 1,
-   "Slot": 11,
-   "id": "magistuarmory:rustedchainmail_boots",
-   "tag": {
-    "Damage": 0
-   }
-  },
-  {
-   "Count": 2,
-   "Slot": 12,
-   "id": "cataclysm:strange_key"
-  },
-  {
-   "Count": 2,
-   "Slot": 13,
-   "id": "minecraft:spectral_arrow"
-  },
-  {
-   "Count": 1,
-   "Slot": 14,
-   "id": "tcrcore:retracement_stone"
-  },
-  {
    "Count": 1,
    "Slot": 16,
    "id": "waystones:warp_stone",
@@ -5327,6 +5313,11 @@
     "Damage": 0,
     "sheath": 0
    }
+  },
+  {
+   "Count": 64,
+   "Slot": 17,
+   "id": "minecraft:arrow"
   },
   {
    "Count": 31,
@@ -5412,6 +5403,37 @@
     },
     "kusabimaru_sheath": 0
    }
+  },
+  {
+   "Count": 1,
+   "Slot": 24,
+   "id": "minecraft:crossbow",
+   "tag": {
+    "Charged": 1,
+    "ChargedProjectiles": [
+     {
+      "Count": 1,
+      "id": "minecraft:arrow"
+     }
+    ],
+    "Damage": 0,
+    "Enchantments": [
+     {
+      "id": "minecraft:piercing",
+      "lvl": 1
+     }
+    ]
+   }
+  },
+  {
+   "Count": 64,
+   "Slot": 25,
+   "id": "minecraft:arrow"
+  },
+  {
+   "Count": 64,
+   "Slot": 26,
+   "id": "minecraft:arrow"
   },
   {
    "Count": 1,
@@ -5504,13 +5526,13 @@
  "OnGround": 1,
  "PortalCooldown": 0,
  "Pos": [
-  155.9087,
+  154.5299,
   7.0,
-  307.179
+  300.5908
  ],
  "Rotation": [
-  143.2588,
-  22.5235
+  4.2614,
+  18.8113
  ],
  "Score": 12488,
  "SelectedItemSlot": 0,
@@ -5544,7 +5566,7 @@
   "mayfly": 0,
   "walkSpeed": 0.1
  },
- "foodExhaustionLevel": 0.0,
+ "foodExhaustionLevel": 0.175,
  "foodLevel": 10,
  "foodSaturationLevel": 1.0,
  "foodTickTimer": 0,
@@ -5555,7 +5577,7 @@
   "evasionHitsRemaining": 0.0,
   "heartStopAccumulatedDamage": 0.0,
   "isCasting": 0,
-  "mana": 30,
+  "mana": 100,
   "spellSelection": {
    "index": -1,
    "lastIndex": -1,
@@ -15041,7 +15063,7 @@
  "stun_shield": 0.0,
  "warden_spawn_tracker": {
   "cooldown_ticks": 0,
-  "ticks_since_last_warning": 124,
+  "ticks_since_last_warning": 5449,
   "warning_level": 0
  }
 }
