@@ -10,7 +10,7 @@
      "id": "minecraft:milk_bucket"
     }
    ],
-   "Duration": 253,
+   "Duration": 251,
    "Id": 10,
    "ShowIcon": 1,
    "ShowParticles": 0,
@@ -25,7 +25,7 @@
      "id": "minecraft:milk_bucket"
     }
    ],
-   "Duration": 253,
+   "Duration": 251,
    "Id": 5,
    "ShowIcon": 1,
    "ShowParticles": 0,
@@ -210,7 +210,7 @@
  "CanUpdate": 1,
  "CitadelData": {},
  "DataVersion": 3465,
- "DeathTime": 3143,
+ "DeathTime": 2080,
  "Dimension": "wraithon:sanctum_of_the_wraithon",
  "EnderItems": [],
  "FallDistance": 0.0,
@@ -4306,14 +4306,11 @@
    "vehicles": []
   },
   "last_send_time": 0,
-  "quark:trying_crawl": 0,
-  "ua_mn_tabi_last_dash": 3498090,
-  "ua_rs_active_until": 3497800,
   "ua_rs_bonus": 0.0,
   "ua_rs_continuous": 0
  },
  "Health": 0.0,
- "HurtByTimestamp": 3169,
+ "HurtByTimestamp": 1085,
  "HurtTime": 0,
  "Inventory": [
   {
@@ -4367,152 +4364,6 @@
    "tag": {
     "Enchantments": [
      {
-      "id": "efn:yamato_doppelganger",
-      "lvl": 1
-     },
-     {
-      "id": "efn:yamato_guard",
-      "lvl": 1
-     },
-     {
-      "id": "efn:yamato_summoned_sword",
-      "lvl": 1
-     },
-     {
-      "id": "minecraft:sharpness",
-      "lvl": 5
-     },
-     {
-      "id": "minecraft:knockback",
-      "lvl": 2
-     },
-     {
-      "id": "minecraft:fire_aspect",
-      "lvl": 2
-     },
-     {
-      "id": "minecraft:looting",
-      "lvl": 3
-     },
-     {
-      "id": "efn:yamato_judgement_cut_end",
-      "lvl": 1
-     },
-     {
-      "id": "efn:yamato_heavy_rain",
-      "lvl": 1
-     }
-    ],
-    "KillCount": 100,
-    "RepairCost": 3,
-    "TotalDamage": 59.7781,
-    "kusabimaru_sheath": 0
-   }
-  },
-  {
-   "Count": 1,
-   "Slot": 2,
-   "id": "cataclysm:the_incinerator",
-   "tag": {
-    "Damage": 0,
-    "Enchantments": [
-     {
-      "id": "minecraft:sharpness",
-      "lvl": 5
-     },
-     {
-      "id": "minecraft:fire_aspect",
-      "lvl": 2
-     },
-     {
-      "id": "minecraft:sweeping",
-      "lvl": 3
-     },
-     {
-      "id": "minecraft:knockback",
-      "lvl": 2
-     },
-     {
-      "id": "minecraft:looting",
-      "lvl": 3
-     }
-    ],
-    "kusabimaru_sheath": 0
-   }
-  },
-  {
-   "Count": 1,
-   "Slot": 3,
-   "id": "efn:kusabimaru",
-   "tag": {
-    "Enchantments": [
-     {
-      "id": "minecraft:sweeping",
-      "lvl": 3
-     },
-     {
-      "id": "minecraft:sharpness",
-      "lvl": 5
-     },
-     {
-      "id": "minecraft:knockback",
-      "lvl": 2
-     },
-     {
-      "id": "minecraft:looting",
-      "lvl": 3
-     },
-     {
-      "id": "minecraft:fire_aspect",
-      "lvl": 2
-     }
-    ],
-    "kusabimaru_sheath": 0
-   }
-  },
-  {
-   "Count": 1,
-   "Slot": 4,
-   "id": "tcrcore:wither_soul_stone_activated",
-   "tag": {
-    "kusabimaru_sheath": 0
-   }
-  },
-  {
-   "Count": 1,
-   "Slot": 5,
-   "id": "minecraft:wooden_sword",
-   "tag": {
-    "Damage": 0,
-    "kusabimaru_sheath": 0
-   }
-  },
-  {
-   "Count": 1,
-   "Slot": 6,
-   "id": "minecraft:stone_sword",
-   "tag": {
-    "Damage": 0,
-    "kusabimaru_sheath": 0
-   }
-  },
-  {
-   "Count": 2,
-   "Slot": 7,
-   "id": "minecraft:ink_sac"
-  },
-  {
-   "Count": 1,
-   "Slot": 8,
-   "id": "tcrcore:ancient_oracle_fragment"
-  },
-  {
-   "Count": 1,
-   "Slot": 27,
-   "id": "efn:yamato_dmc_in_sheath",
-   "tag": {
-    "Enchantments": [
-     {
       "id": "minecraft:sharpness",
       "lvl": 5
      },
@@ -4557,6 +4408,121 @@
   },
   {
    "Count": 1,
+   "Slot": 2,
+   "id": "efn:kusabimaru",
+   "tag": {
+    "Enchantments": [
+     {
+      "id": "minecraft:sweeping",
+      "lvl": 3
+     },
+     {
+      "id": "minecraft:sharpness",
+      "lvl": 5
+     },
+     {
+      "id": "minecraft:knockback",
+      "lvl": 2
+     },
+     {
+      "id": "minecraft:looting",
+      "lvl": 3
+     },
+     {
+      "id": "minecraft:fire_aspect",
+      "lvl": 2
+     }
+    ],
+    "kusabimaru_sheath": 0
+   }
+  },
+  {
+   "Count": 1,
+   "Slot": 3,
+   "id": "efn:yamato_dmc_in_sheath",
+   "tag": {
+    "Enchantments": [
+     {
+      "id": "efn:yamato_doppelganger",
+      "lvl": 1
+     },
+     {
+      "id": "efn:yamato_guard",
+      "lvl": 1
+     },
+     {
+      "id": "efn:yamato_summoned_sword",
+      "lvl": 1
+     },
+     {
+      "id": "minecraft:sharpness",
+      "lvl": 5
+     },
+     {
+      "id": "minecraft:knockback",
+      "lvl": 2
+     },
+     {
+      "id": "minecraft:fire_aspect",
+      "lvl": 2
+     },
+     {
+      "id": "minecraft:looting",
+      "lvl": 3
+     },
+     {
+      "id": "efn:yamato_judgement_cut_end",
+      "lvl": 1
+     },
+     {
+      "id": "efn:yamato_heavy_rain",
+      "lvl": 1
+     }
+    ],
+    "KillCount": 100,
+    "RepairCost": 3,
+    "TotalDamage": 73.381,
+    "kusabimaru_sheath": 0
+   }
+  },
+  {
+   "Count": 1,
+   "Slot": 4,
+   "id": "tcrcore:wither_soul_stone_activated",
+   "tag": {
+    "kusabimaru_sheath": 0
+   }
+  },
+  {
+   "Count": 1,
+   "Slot": 5,
+   "id": "minecraft:wooden_sword",
+   "tag": {
+    "Damage": 0,
+    "kusabimaru_sheath": 0
+   }
+  },
+  {
+   "Count": 1,
+   "Slot": 6,
+   "id": "minecraft:stone_sword",
+   "tag": {
+    "Damage": 0,
+    "kusabimaru_sheath": 0
+   }
+  },
+  {
+   "Count": 2,
+   "Slot": 7,
+   "id": "minecraft:ink_sac"
+  },
+  {
+   "Count": 1,
+   "Slot": 8,
+   "id": "tcrcore:ancient_oracle_fragment"
+  },
+  {
+   "Count": 1,
    "Slot": 28,
    "id": "tcrcore:magic_tachi",
    "tag": {
@@ -4591,6 +4557,37 @@
      "mustEquip": 0,
      "spellWheel": 1
     }
+   }
+  },
+  {
+   "Count": 1,
+   "Slot": 29,
+   "id": "cataclysm:the_incinerator",
+   "tag": {
+    "Damage": 0,
+    "Enchantments": [
+     {
+      "id": "minecraft:sharpness",
+      "lvl": 5
+     },
+     {
+      "id": "minecraft:fire_aspect",
+      "lvl": 2
+     },
+     {
+      "id": "minecraft:sweeping",
+      "lvl": 3
+     },
+     {
+      "id": "minecraft:knockback",
+      "lvl": 2
+     },
+     {
+      "id": "minecraft:looting",
+      "lvl": 3
+     }
+    ],
+    "kusabimaru_sheath": 0
    }
   },
   {
@@ -4722,9 +4719,9 @@
  "LastDeathLocation": {
   "dimension": "wraithon:sanctum_of_the_wraithon",
   "pos": [
-   126,
+   132,
    7,
-   291
+   269
   ]
  },
  "Motion": [
@@ -4735,16 +4732,16 @@
  "OnGround": 1,
  "PortalCooldown": 0,
  "Pos": [
-  126.2399,
+  131.3888,
   7.0,
-  290.8481
+  268.4061
  ],
  "Rotation": [
-  -25.3043,
+  -42.1048,
   0.0
  ],
  "Score": 28288,
- "SelectedItemSlot": 1,
+ "SelectedItemSlot": 3,
  "SleepTimer": 0,
  "SpawnAngle": 0.0,
  "SpawnDimension": "wraithon:sanctum_of_the_wraithon",
@@ -4772,7 +4769,7 @@
   "mayfly": 0,
   "walkSpeed": 0.1
  },
- "foodExhaustionLevel": 3.918,
+ "foodExhaustionLevel": 0.5,
  "foodLevel": 20,
  "foodSaturationLevel": 1.0,
  "foodTickTimer": 0,
@@ -15090,7 +15087,7 @@
  "seenCredits": 0,
  "warden_spawn_tracker": {
   "cooldown_ticks": 0,
-  "ticks_since_last_warning": 6922,
+  "ticks_since_last_warning": 8042,
   "warning_level": 0
  }
 }
