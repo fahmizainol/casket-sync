@@ -3,10 +3,9 @@
 	fly: false
 	god: false
 	nick: ""
-	last_seen: { dim: "wraithon:sanctum_of_the_wraithon", x: 154, y: 7, z: 314, time: 1795877059167L, xRot: 0.0f, yRot: 146.09473f }
+	last_seen: { dim: "wraithon:sanctum_of_the_wraithon", x: 129, y: 7, z: 265, time: 1795882113812L, xRot: 0.0f, yRot: -21.03955f }
 	recording: "none"
 	teleport_history: [
-		{ dim: "wraithon:sanctum_of_the_wraithon", x: 171, y: 7, z: 288, time: 1795869575947L }
 		{ dim: "wraithon:sanctum_of_the_wraithon", x: 160, y: 7, z: 314, time: 1795869575984L }
 		{ dim: "wraithon:sanctum_of_the_wraithon", x: 169, y: 10, z: 293, time: 1795869612570L }
 		{ dim: "wraithon:sanctum_of_the_wraithon", x: 150, y: 7, z: 322, time: 1795869665854L }
@@ -16,6 +15,7 @@
 		{ dim: "wraithon:sanctum_of_the_wraithon", x: 171, y: 7, z: 308, time: 1795869818011L }
 		{ dim: "wraithon:sanctum_of_the_wraithon", x: 153, y: 7, z: 300, time: 1795870557255L }
 		{ dim: "wraithon:sanctum_of_the_wraithon", x: 159, y: 7, z: 324, time: 1795870701919L }
+		{ dim: "wraithon:sanctum_of_the_wraithon", x: 129, y: 6, z: 264, time: 1795882127857L }
 	]
 	homes: { }
 	kit_use_times: { }

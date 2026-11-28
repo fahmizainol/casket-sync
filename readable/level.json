@@ -245,7 +245,7 @@
    ]
   },
   "DataVersion": 3465,
-  "DayTime": 2767574,
+  "DayTime": 2773574,
   "Difficulty": 3,
   "DifficultyLocked": 0,
   "DragonFight": {
@@ -428,7 +428,7 @@
    "weightPenalty": "0"
   },
   "GameType": 0,
-  "LastPlayed": 1795881913589,
+  "LastPlayed": 1795882213619,
   "LevelName": "rotters (fixed)",
   "Player": {
    "AbsorptionAmount": 0.0,
@@ -442,11 +442,56 @@
        "id": "minecraft:milk_bucket"
       }
      ],
-     "Duration": 255,
+     "Duration": 254,
      "Id": 10,
      "ShowIcon": 1,
      "ShowParticles": 0,
      "forge:id": "minecraft:regeneration"
+    },
+    {
+     "Ambient": 0,
+     "Amplifier": 1,
+     "CurativeItems": [
+      {
+       "Count": 1,
+       "id": "minecraft:milk_bucket"
+      }
+     ],
+     "Duration": 6,
+     "Id": 158,
+     "ShowIcon": 0,
+     "ShowParticles": 0,
+     "forge:id": "efn:verticalstop"
+    },
+    {
+     "Ambient": 0,
+     "Amplifier": 0,
+     "CurativeItems": [
+      {
+       "Count": 1,
+       "id": "minecraft:milk_bucket"
+      }
+     ],
+     "Duration": 26,
+     "Id": 147,
+     "ShowIcon": 0,
+     "ShowParticles": 0,
+     "forge:id": "efn:invincibility"
+    },
+    {
+     "Ambient": 0,
+     "Amplifier": 7,
+     "CurativeItems": [
+      {
+       "Count": 1,
+       "id": "minecraft:milk_bucket"
+      }
+     ],
+     "Duration": 552,
+     "Id": 21,
+     "ShowIcon": 1,
+     "ShowParticles": 0,
+     "forge:id": "minecraft:health_boost"
     },
     {
      "Ambient": 1,
@@ -457,7 +502,7 @@
        "id": "minecraft:milk_bucket"
       }
      ],
-     "Duration": 255,
+     "Duration": 257,
      "Id": 5,
      "ShowIcon": 1,
      "ShowParticles": 0,
@@ -606,6 +651,18 @@
         1450744508
        ],
        "UUID_str": "11451419-1981-0234-1234-123456789abc"
+      },
+      {
+       "Amount": 32.0,
+       "Name": "effect.minecraft.health_boost 7",
+       "Operation": 0,
+       "UUID": [
+        1567558562,
+        294012588,
+        -1198078436,
+        1559140812
+       ],
+       "UUID_str": "5d6f0ba2-1186-46ac-b896-c61c5cee99cc"
       }
      ],
      "Name": "minecraft:generic.max_health"
@@ -642,7 +699,7 @@
    "CanUpdate": 1,
    "CitadelData": {},
    "DataVersion": 3465,
-   "DeathTime": 8080,
+   "DeathTime": 0,
    "Dimension": "wraithon:sanctum_of_the_wraithon",
    "EnderItems": [],
    "FallDistance": 0.0,
@@ -1744,8 +1801,8 @@
     },
     "invincible:invincible_entity": {},
     "invincible:invincible_player": {
-     "currentDataNodeId": 1,
-     "currentLogicNodeId": 42
+     "currentDataNodeId": 68,
+     "currentLogicNodeId": 68
     },
     "lost_aether_content:player_capability": {
      "InKingFight": 0,
@@ -1805,7 +1862,7 @@
       "dual_annihilator_lock": 0,
       "gauntlet_of_guard_lock": 0,
       "infernal_forge_lock": 0,
-      "is_lock_on": 1,
+      "is_lock_on": 0,
       "is_lock_onisLocked": 0,
       "skill_point": 0.0,
       "soul_render_lock": 0,
@@ -2022,7 +2079,6 @@
     },
     "accepted": 0,
     "can_accept": 0,
-    "death_triggered": 1,
     "find_me": {
      "autoBindIgnored": [],
      "autoBindTypeBlacklist": [],
@@ -4738,11 +4794,13 @@
      "vehicles": []
     },
     "last_send_time": 0,
+    "quark:trying_crawl": 0,
+    "ua_mn_tabi_last_dash": 3519676,
     "ua_rs_bonus": 0.0,
     "ua_rs_continuous": 0
    },
-   "Health": 0.0,
-   "HurtByTimestamp": 1085,
+   "Health": 69.0,
+   "HurtByTimestamp": 226,
    "HurtTime": 0,
    "Inventory": [
     {
@@ -4834,7 +4892,7 @@
       ],
       "KillCount": 9,
       "RepairCost": 31,
-      "TotalDamage": 65658.6875,
+      "TotalDamage": 65734.4609,
       "kusabimaru_sheath": 0
      }
     },
@@ -5157,23 +5215,23 @@
     ]
    },
    "Motion": [
-    0.0,
+    0.0075,
     -0.0784,
     0.0
    ],
-   "OnGround": 1,
+   "OnGround": 0,
    "PortalCooldown": 0,
    "Pos": [
-    131.3888,
-    7.0,
-    268.4061
+    176.4606,
+    7.2,
+    278.2821
    ],
    "Rotation": [
-    -42.1048,
-    0.0
+    65.157,
+    11.0334
    ],
    "Score": 28288,
-   "SelectedItemSlot": 3,
+   "SelectedItemSlot": 1,
    "SleepTimer": 0,
    "SpawnAngle": 0.0,
    "SpawnDimension": "wraithon:sanctum_of_the_wraithon",
@@ -5201,7 +5259,7 @@
     "mayfly": 0,
     "walkSpeed": 0.1
    },
-   "foodExhaustionLevel": 0.5,
+   "foodExhaustionLevel": 3.1,
    "foodLevel": 20,
    "foodSaturationLevel": 1.0,
    "foodTickTimer": 0,
@@ -5212,7 +5270,7 @@
     "evasionHitsRemaining": 0.0,
     "heartStopAccumulatedDamage": 0.0,
     "isCasting": 0,
-    "mana": 125,
+    "mana": 86,
     "spellSelection": {
      "index": -1,
      "lastIndex": -1,
@@ -5220,6 +5278,7 @@
      "slot": ""
     }
    },
+   "max_stun_shield": 0.0,
    "playerGameType": 0,
    "recipeBook": {
     "isBlastingFurnaceFilteringCraftable": 0,
@@ -15517,9 +15576,10 @@
     ]
    },
    "seenCredits": 0,
+   "stun_shield": 0.0,
    "warden_spawn_tracker": {
     "cooldown_ticks": 0,
-    "ticks_since_last_warning": 8042,
+    "ticks_since_last_warning": 8731,
     "warning_level": 0
    }
   },
@@ -15531,7 +15591,7 @@
   "SpawnX": 208,
   "SpawnY": 73,
   "SpawnZ": -672,
-  "Time": 3513720,
+  "Time": 3519720,
   "Version": {
    "Id": 3465,
    "Name": "1.20.1",
@@ -15544,8 +15604,8 @@
    -1997551884,
    -2024141775
   ],
-  "WanderingTraderSpawnChance": 75,
-  "WanderingTraderSpawnDelay": 6000,
+  "WanderingTraderSpawnChance": 50,
+  "WanderingTraderSpawnDelay": 0,
   "WasModded": 1,
   "WorldGenSettings": {
    "bonus_chest": 0,
@@ -16233,9 +16293,9 @@
   "forgeLifecycle": "stable",
   "hardcore": 0,
   "initialized": 1,
-  "rainTime": 115391,
+  "rainTime": 109391,
   "raining": 0,
-  "thunderTime": 119527,
+  "thunderTime": 113527,
   "thundering": 0,
   "version": 19133
  },
