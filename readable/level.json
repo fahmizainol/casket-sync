@@ -245,7 +245,7 @@
    ]
   },
   "DataVersion": 3465,
-  "DayTime": 2791574,
+  "DayTime": 2797574,
   "Difficulty": 3,
   "DifficultyLocked": 0,
   "DragonFight": {
@@ -428,7 +428,7 @@
    "weightPenalty": "0"
   },
   "GameType": 0,
-  "LastPlayed": 1795883113603,
+  "LastPlayed": 1795883413617,
   "LevelName": "rotters (fixed)",
   "Player": {
    "AbsorptionAmount": 0.0,
@@ -442,11 +442,26 @@
        "id": "minecraft:milk_bucket"
       }
      ],
-     "Duration": 249,
+     "Duration": 257,
      "Id": 10,
      "ShowIcon": 1,
      "ShowParticles": 0,
      "forge:id": "minecraft:regeneration"
+    },
+    {
+     "Ambient": 0,
+     "Amplifier": 7,
+     "CurativeItems": [
+      {
+       "Count": 1,
+       "id": "minecraft:milk_bucket"
+      }
+     ],
+     "Duration": 499,
+     "Id": 21,
+     "ShowIcon": 1,
+     "ShowParticles": 0,
+     "forge:id": "minecraft:health_boost"
     },
     {
      "Ambient": 1,
@@ -457,7 +472,7 @@
        "id": "minecraft:milk_bucket"
       }
      ],
-     "Duration": 249,
+     "Duration": 257,
      "Id": 5,
      "ShowIcon": 1,
      "ShowParticles": 0,
@@ -614,13 +629,21 @@
         1450744508
        ],
        "UUID_str": "11451419-1981-0234-1234-123456789abc"
+      },
+      {
+       "Amount": 32.0,
+       "Name": "effect.minecraft.health_boost 7",
+       "Operation": 0,
+       "UUID": [
+        1567558562,
+        294012588,
+        -1198078436,
+        1559140812
+       ],
+       "UUID_str": "5d6f0ba2-1186-46ac-b896-c61c5cee99cc"
       }
      ],
      "Name": "minecraft:generic.max_health"
-    },
-    {
-     "Base": 1.0,
-     "Name": "attributeslib:draw_speed"
     },
     {
      "Base": 0.0,
@@ -654,8 +677,8 @@
    "CanUpdate": 1,
    "CitadelData": {},
    "DataVersion": 3465,
-   "DeathTime": 0,
-   "Dimension": "tcrcore:sanctum",
+   "DeathTime": 56,
+   "Dimension": "wraithon:sanctum_of_the_wraithon",
    "EnderItems": [],
    "FallDistance": 0.0,
    "FallFlying": 0,
@@ -1076,7 +1099,7 @@
      "passive4": "epicfight:vengeance",
      "passive5": "epicfight:bonebreaker",
      "passive6": "dodge_parry_reward:heal4",
-     "playerMode": "VANILLA",
+     "playerMode": "EPICFIGHT",
      "replace_cooldowns": {
       "basic_attack": 0,
       "dodge": 0,
@@ -1755,7 +1778,7 @@
     "invincible:invincible_entity": {},
     "invincible:invincible_player": {
      "currentDataNodeId": 1,
-     "currentLogicNodeId": 212
+     "currentLogicNodeId": 42
     },
     "lost_aether_content:player_capability": {
      "InKingFight": 0,
@@ -1815,7 +1838,7 @@
       "dual_annihilator_lock": 0,
       "gauntlet_of_guard_lock": 0,
       "infernal_forge_lock": 0,
-      "is_lock_on": 0,
+      "is_lock_on": 1,
       "is_lock_onisLocked": 0,
       "skill_point": 0.0,
       "soul_render_lock": 0,
@@ -2032,6 +2055,7 @@
     },
     "accepted": 0,
     "can_accept": 0,
+    "death_triggered": 1,
     "find_me": {
      "autoBindIgnored": [],
      "autoBindTypeBlacklist": [],
@@ -4747,14 +4771,12 @@
      "vehicles": []
     },
     "last_send_time": 0,
-    "quark:trying_crawl": 0,
-    "ua_mn_tabi_last_dash": 3536886,
-    "ua_rs_active_until": 3537203,
+    "ua_rs_active_until": 3543654,
     "ua_rs_bonus": 0.0,
     "ua_rs_continuous": 0
    },
-   "Health": 37.0,
-   "HurtByTimestamp": 6407,
+   "Health": 0.0,
+   "HurtByTimestamp": 2007,
    "HurtTime": 0,
    "Inventory": [
     {
@@ -4926,7 +4948,7 @@
       "irons_spellbooks:spell_container": {
        "data": [
         {
-         "id": "irons_spellbooks:flaming_strike",
+         "id": "irons_spellbooks:raise_hell",
          "index": 0,
          "level": 2
         }
@@ -4982,13 +5004,8 @@
      "id": "tcrcore:ancient_oracle_fragment"
     },
     {
-     "Count": 3,
+     "Count": 2,
      "Slot": 9,
-     "id": "minecraft:blaze_rod"
-    },
-    {
-     "Count": 3,
-     "Slot": 10,
      "id": "minecraft:blaze_powder"
     },
     {
@@ -5212,9 +5229,9 @@
    "LastDeathLocation": {
     "dimension": "wraithon:sanctum_of_the_wraithon",
     "pos": [
-     168,
-     7,
-     334
+     192,
+     8,
+     326
     ]
    },
    "Motion": [
@@ -5225,13 +5242,13 @@
    "OnGround": 1,
    "PortalCooldown": 0,
    "Pos": [
-    -115.5529,
-    79.0,
-    -125.5975
+    191.7622,
+    7.0,
+    326.2221
    ],
    "Rotation": [
-    -136.7872,
-    15.0981
+    -101.1998,
+    0.0
    ],
    "Score": 28288,
    "SelectedItemSlot": 3,
@@ -5262,18 +5279,25 @@
     "mayfly": 0,
     "walkSpeed": 0.1
    },
-   "foodExhaustionLevel": 2.977,
+   "foodExhaustionLevel": 2.193,
    "foodLevel": 20,
    "foodSaturationLevel": 1.0,
    "foodTickTimer": 0,
    "irons_spellbooks:magic_data": {
-    "castingEquipmentSlot": "",
+    "castingEquipmentSlot": "mainhand",
     "castingSpellId": "",
     "castingSpellLevel": 0,
+    "cooldowns": [
+     {
+      "cdr": 562,
+      "id": "irons_spellbooks:raise_hell",
+      "scd": 1000
+     }
+    ],
     "evasionHitsRemaining": 0.0,
     "heartStopAccumulatedDamage": 0.0,
     "isCasting": 0,
-    "mana": 225,
+    "mana": 9,
     "spellSelection": {
      "index": -1,
      "lastIndex": -1,
@@ -5281,7 +5305,6 @@
      "slot": ""
     }
    },
-   "max_stun_shield": 0.0,
    "playerGameType": 0,
    "recipeBook": {
     "isBlastingFurnaceFilteringCraftable": 0,
@@ -15579,10 +15602,9 @@
     ]
    },
    "seenCredits": 0,
-   "stun_shield": 0.0,
    "warden_spawn_tracker": {
     "cooldown_ticks": 0,
-    "ticks_since_last_warning": 2098,
+    "ticks_since_last_warning": 7738,
     "warning_level": 0
    }
   },
@@ -15594,7 +15616,7 @@
   "SpawnX": 208,
   "SpawnY": 73,
   "SpawnZ": -672,
-  "Time": 3537720,
+  "Time": 3543720,
   "Version": {
    "Id": 3465,
    "Name": "1.20.1",
@@ -15607,8 +15629,8 @@
    -1997551884,
    -2024141775
   ],
-  "WanderingTraderSpawnChance": 50,
-  "WanderingTraderSpawnDelay": 6000,
+  "WanderingTraderSpawnChance": 75,
+  "WanderingTraderSpawnDelay": 0,
   "WasModded": 1,
   "WorldGenSettings": {
    "bonus_chest": 0,
@@ -16296,9 +16318,9 @@
   "forgeLifecycle": "stable",
   "hardcore": 0,
   "initialized": 1,
-  "rainTime": 91391,
+  "rainTime": 85391,
   "raining": 0,
-  "thunderTime": 95527,
+  "thunderTime": 89527,
   "thundering": 0,
   "version": 19133
  },
