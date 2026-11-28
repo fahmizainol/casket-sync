@@ -10,7 +10,7 @@
      "id": "minecraft:milk_bucket"
     }
    ],
-   "Duration": 257,
+   "Duration": 253,
    "Id": 10,
    "ShowIcon": 1,
    "ShowParticles": 0,
@@ -25,7 +25,7 @@
      "id": "minecraft:milk_bucket"
     }
    ],
-   "Duration": 499,
+   "Duration": 452,
    "Id": 21,
    "ShowIcon": 1,
    "ShowParticles": 0,
@@ -40,7 +40,7 @@
      "id": "minecraft:milk_bucket"
     }
    ],
-   "Duration": 257,
+   "Duration": 253,
    "Id": 5,
    "ShowIcon": 1,
    "ShowParticles": 0,
@@ -72,14 +72,6 @@
   {
    "Base": 0.0,
    "Name": "epicfight:stun_armor"
-  },
-  {
-   "Base": 0.0,
-   "Name": "attributeslib:overheal"
-  },
-  {
-   "Base": 1.0,
-   "Name": "irons_spellbooks:spell_power"
   },
   {
    "Base": 40.0,
@@ -245,7 +237,7 @@
  "CanUpdate": 1,
  "CitadelData": {},
  "DataVersion": 3465,
- "DeathTime": 56,
+ "DeathTime": 0,
  "Dimension": "wraithon:sanctum_of_the_wraithon",
  "EnderItems": [],
  "FallDistance": 0.0,
@@ -1345,8 +1337,8 @@
   },
   "invincible:invincible_entity": {},
   "invincible:invincible_player": {
-   "currentDataNodeId": 1,
-   "currentLogicNodeId": 42
+   "currentDataNodeId": 214,
+   "currentLogicNodeId": 214
   },
   "lost_aether_content:player_capability": {
    "InKingFight": 0,
@@ -1623,7 +1615,6 @@
   },
   "accepted": 0,
   "can_accept": 0,
-  "death_triggered": 1,
   "find_me": {
    "autoBindIgnored": [],
    "autoBindTypeBlacklist": [],
@@ -4339,12 +4330,12 @@
    "vehicles": []
   },
   "last_send_time": 0,
-  "ua_rs_active_until": 3543654,
+  "ua_rs_active_until": 3549704,
   "ua_rs_bonus": 0.0,
   "ua_rs_continuous": 0
  },
- "Health": 0.0,
- "HurtByTimestamp": 2007,
+ "Health": 69.0,
+ "HurtByTimestamp": 0,
  "HurtTime": 0,
  "Inventory": [
   {
@@ -4392,19 +4383,18 @@
     ],
     "KillCount": 9,
     "RepairCost": 31,
-    "TotalDamage": 66363.25,
+    "TotalDamage": 66363.6953,
     "kusabimaru_sheath": 0
    }
   },
   {
    "Count": 1,
    "Slot": 1,
-   "id": "efn:crimson_moon",
+   "id": "efn:kusabimaru",
    "tag": {
-    "Damage": 0,
     "Enchantments": [
      {
-      "id": "minecraft:looting",
+      "id": "minecraft:sweeping",
       "lvl": 3
      },
      {
@@ -4416,27 +4406,14 @@
       "lvl": 2
      },
      {
-      "id": "efn:scythe_enhance",
-      "lvl": 1
+      "id": "minecraft:looting",
+      "lvl": 3
      },
      {
-      "id": "minecraft:sweeping",
-      "lvl": 3
+      "id": "minecraft:fire_aspect",
+      "lvl": 2
      }
     ],
-    "RepairCost": 1,
-    "irons_spellbooks:spell_container": {
-     "data": [
-      {
-       "id": "irons_spellbooks:haste",
-       "index": 0,
-       "level": 2
-      }
-     ],
-     "maxSpells": 1,
-     "mustEquip": 0,
-     "spellWheel": 1
-    },
     "kusabimaru_sheath": 0
    }
   },
@@ -4485,7 +4462,7 @@
     ],
     "KillCount": 100,
     "RepairCost": 3,
-    "TotalDamage": 97.4974,
+    "TotalDamage": 98.2356,
     "kusabimaru_sheath": 0
    }
   },
@@ -4531,8 +4508,44 @@
   {
    "Count": 1,
    "Slot": 4,
-   "id": "tcrcore:wither_soul_stone_activated",
+   "id": "efn:crimson_moon",
    "tag": {
+    "Damage": 0,
+    "Enchantments": [
+     {
+      "id": "minecraft:looting",
+      "lvl": 3
+     },
+     {
+      "id": "minecraft:sharpness",
+      "lvl": 5
+     },
+     {
+      "id": "minecraft:knockback",
+      "lvl": 2
+     },
+     {
+      "id": "efn:scythe_enhance",
+      "lvl": 1
+     },
+     {
+      "id": "minecraft:sweeping",
+      "lvl": 3
+     }
+    ],
+    "RepairCost": 1,
+    "irons_spellbooks:spell_container": {
+     "data": [
+      {
+       "id": "irons_spellbooks:haste",
+       "index": 0,
+       "level": 2
+      }
+     ],
+     "maxSpells": 1,
+     "mustEquip": 0,
+     "spellWheel": 1
+    },
     "kusabimaru_sheath": 0
    }
   },
@@ -4575,6 +4588,14 @@
    "Count": 2,
    "Slot": 9,
    "id": "minecraft:blaze_powder"
+  },
+  {
+   "Count": 1,
+   "Slot": 10,
+   "id": "tcrcore:wither_soul_stone_activated",
+   "tag": {
+    "kusabimaru_sheath": 0
+   }
   },
   {
    "Count": 1,
@@ -4624,36 +4645,6 @@
      {
       "id": "minecraft:looting",
       "lvl": 3
-     }
-    ],
-    "kusabimaru_sheath": 0
-   }
-  },
-  {
-   "Count": 1,
-   "Slot": 30,
-   "id": "efn:kusabimaru",
-   "tag": {
-    "Enchantments": [
-     {
-      "id": "minecraft:sweeping",
-      "lvl": 3
-     },
-     {
-      "id": "minecraft:sharpness",
-      "lvl": 5
-     },
-     {
-      "id": "minecraft:knockback",
-      "lvl": 2
-     },
-     {
-      "id": "minecraft:looting",
-      "lvl": 3
-     },
-     {
-      "id": "minecraft:fire_aspect",
-      "lvl": 2
      }
     ],
     "kusabimaru_sheath": 0
@@ -4797,9 +4788,9 @@
  "LastDeathLocation": {
   "dimension": "wraithon:sanctum_of_the_wraithon",
   "pos": [
-   192,
-   8,
-   326
+   157,
+   7,
+   295
   ]
  },
  "Motion": [
@@ -4810,16 +4801,16 @@
  "OnGround": 1,
  "PortalCooldown": 0,
  "Pos": [
-  191.7622,
+  157.9688,
   7.0,
-  326.2221
+  316.1331
  ],
  "Rotation": [
-  -101.1998,
-  0.0
+  159.1388,
+  -7.5291
  ],
  "Score": 28288,
- "SelectedItemSlot": 3,
+ "SelectedItemSlot": 1,
  "SleepTimer": 0,
  "SpawnAngle": 0.0,
  "SpawnDimension": "wraithon:sanctum_of_the_wraithon",
@@ -4847,25 +4838,18 @@
   "mayfly": 0,
   "walkSpeed": 0.1
  },
- "foodExhaustionLevel": 2.193,
+ "foodExhaustionLevel": 3.573,
  "foodLevel": 20,
  "foodSaturationLevel": 1.0,
  "foodTickTimer": 0,
  "irons_spellbooks:magic_data": {
-  "castingEquipmentSlot": "mainhand",
+  "castingEquipmentSlot": "",
   "castingSpellId": "",
   "castingSpellLevel": 0,
-  "cooldowns": [
-   {
-    "cdr": 562,
-    "id": "irons_spellbooks:raise_hell",
-    "scd": 1000
-   }
-  ],
   "evasionHitsRemaining": 0.0,
   "heartStopAccumulatedDamage": 0.0,
   "isCasting": 0,
-  "mana": 9,
+  "mana": 65,
   "spellSelection": {
    "index": -1,
    "lastIndex": -1,
@@ -4873,6 +4857,7 @@
    "slot": ""
   }
  },
+ "max_stun_shield": 0.0,
  "playerGameType": 0,
  "recipeBook": {
   "isBlastingFurnaceFilteringCraftable": 0,
@@ -15170,9 +15155,10 @@
   ]
  },
  "seenCredits": 0,
+ "stun_shield": 0.0,
  "warden_spawn_tracker": {
   "cooldown_ticks": 0,
-  "ticks_since_last_warning": 7738,
+  "ticks_since_last_warning": 907,
   "warning_level": 0
  }
 }
