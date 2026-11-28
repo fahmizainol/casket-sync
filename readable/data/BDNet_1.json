@@ -4800,7 +4800,7 @@
      }
     },
     {
-     "amount": 591,
+     "amount": 592,
      "key": {
       "stack": {
        "item": "beyonddimensions:shattered_space_time_crystallization"
@@ -7541,15 +7541,6 @@
      "key": {
       "stack": {
        "item": "minecraft:poisonous_potato"
-      },
-      "type": "beyonddimensions:stack_type/item"
-     }
-    },
-    {
-     "amount": 18,
-     "key": {
-      "stack": {
-       "item": "minecraft:spectral_arrow"
       },
       "type": "beyonddimensions:stack_type/item"
      }
