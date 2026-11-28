@@ -907,7 +907,7 @@
      }
     },
     {
-     "amount": 588,
+     "amount": 589,
      "key": {
       "stack": {
        "item": "beyonddimensions:shattered_space_time_crystallization"
@@ -1234,24 +1234,6 @@
      "key": {
       "stack": {
        "item": "minecraft:chiseled_sandstone"
-      },
-      "type": "beyonddimensions:stack_type/item"
-     }
-    },
-    {
-     "amount": 1,
-     "key": {
-      "stack": {
-       "item": "minecraft:crossbow",
-       "tag": {
-        "Damage": 0,
-        "Enchantments": [
-         {
-          "id": "minecraft:piercing",
-          "lvl": 1
-         }
-        ]
-       }
       },
       "type": "beyonddimensions:stack_type/item"
      }
