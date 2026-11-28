@@ -4800,7 +4800,7 @@
      }
     },
     {
-     "amount": 596,
+     "amount": 597,
      "key": {
       "stack": {
        "item": "beyonddimensions:shattered_space_time_crystallization"
@@ -4853,6 +4853,18 @@
      "key": {
       "stack": {
        "item": "minecraft:map"
+      },
+      "type": "beyonddimensions:stack_type/item"
+     }
+    },
+    {
+     "amount": 47,
+     "key": {
+      "stack": {
+       "item": "minecraft:tipped_arrow",
+       "tag": {
+        "Potion": "minecraft:strong_poison"
+       }
       },
       "type": "beyonddimensions:stack_type/item"
      }
@@ -5091,6 +5103,15 @@
      "key": {
       "stack": {
        "item": "cataclysm:stone_tile_stairs"
+      },
+      "type": "beyonddimensions:stack_type/item"
+     }
+    },
+    {
+     "amount": 22,
+     "key": {
+      "stack": {
+       "item": "cataclysm:void_scatter_arrow"
       },
       "type": "beyonddimensions:stack_type/item"
      }

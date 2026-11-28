@@ -862,15 +862,6 @@
      }
     },
     {
-     "amount": 32,
-     "key": {
-      "stack": {
-       "item": "minecraft:golden_carrot"
-      },
-      "type": "beyonddimensions:stack_type/item"
-     }
-    },
-    {
      "amount": 1,
      "key": {
       "stack": {
@@ -907,7 +898,7 @@
      }
     },
     {
-     "amount": 597,
+     "amount": 598,
      "key": {
       "stack": {
        "item": "beyonddimensions:shattered_space_time_crystallization"
@@ -3045,7 +3036,7 @@
      }
     },
     {
-     "amount": 198,
+     "amount": 376,
      "key": {
       "stack": {
        "item": "minecraft:arrow"

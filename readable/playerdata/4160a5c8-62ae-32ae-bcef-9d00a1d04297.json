@@ -10,7 +10,7 @@
      "id": "minecraft:milk_bucket"
     }
    ],
-   "Duration": 257,
+   "Duration": 242,
    "Id": 10,
    "ShowIcon": 1,
    "ShowParticles": 0,
@@ -25,11 +25,26 @@
      "id": "minecraft:milk_bucket"
     }
    ],
-   "Duration": 232,
+   "Duration": 420,
    "Id": 21,
    "ShowIcon": 1,
    "ShowParticles": 0,
    "forge:id": "minecraft:health_boost"
+  },
+  {
+   "Ambient": 0,
+   "Amplifier": 1,
+   "CurativeItems": [
+    {
+     "Count": 1,
+     "id": "minecraft:milk_bucket"
+    }
+   ],
+   "Duration": 55,
+   "Id": 163,
+   "ShowIcon": 1,
+   "ShowParticles": 1,
+   "forge:id": "efn:stop"
   },
   {
    "Ambient": 1,
@@ -625,9 +640,11 @@
     }
    ]
   },
-  "efn:original_skill_memory": {},
+  "efn:original_skill_memory": {
+   "DODGE": "efn:efn_step"
+  },
   "epicfight:skill_cap": {
-   "dodge": "efn:efn_step",
+   "dodge": "efn:yamato_step",
    "efn_sekiro": "efn:mortal_blade",
    "guard": "efn:efn_parry",
    "judgmentcut_end": "efn:judgementcutend",
@@ -4342,13 +4359,14 @@
    "vehicles": []
   },
   "last_send_time": 0,
-  "ua_mn_tabi_last_dash": 3585682,
-  "ua_rs_active_until": 3584462,
+  "quark:trying_crawl": 0,
+  "ua_mn_tabi_last_dash": 3591641,
+  "ua_rs_active_until": 3591620,
   "ua_rs_bonus": 0.0,
   "ua_rs_continuous": 0
  },
- "Health": 18.1018,
- "HurtByTimestamp": 2820,
+ "Health": 67.2662,
+ "HurtByTimestamp": 8596,
  "HurtTime": 0,
  "Inventory": [
   {
@@ -4396,7 +4414,7 @@
     ],
     "KillCount": 9,
     "RepairCost": 31,
-    "TotalDamage": 66950.0,
+    "TotalDamage": 67111.1328,
     "kusabimaru_sheath": 0
    }
   },
@@ -4475,7 +4493,7 @@
     ],
     "KillCount": 100,
     "RepairCost": 3,
-    "TotalDamage": 98.3922,
+    "TotalDamage": 701.546,
     "kusabimaru_sheath": 0
    }
   },
@@ -4601,17 +4619,40 @@
    "id": "supplementaries:ash"
   },
   {
-   "Count": 22,
+   "Count": 60,
    "Slot": 12,
-   "id": "cataclysm:void_scatter_arrow"
+   "id": "minecraft:tipped_arrow",
+   "tag": {
+    "Potion": "minecraft:strong_harming"
+   }
   },
   {
    "Count": 64,
    "Slot": 13,
+   "id": "minecraft:arrow"
+  },
+  {
+   "Count": 1,
+   "Slot": 14,
    "id": "minecraft:tipped_arrow",
    "tag": {
     "Potion": "minecraft:strong_poison"
    }
+  },
+  {
+   "Count": 64,
+   "Slot": 15,
+   "id": "minecraft:arrow"
+  },
+  {
+   "Count": 64,
+   "Slot": 16,
+   "id": "minecraft:arrow"
+  },
+  {
+   "Count": 4,
+   "Slot": 17,
+   "id": "minecraft:arrow"
   },
   {
    "Count": 1,
@@ -4814,19 +4855,19 @@
   -0.0784,
   0.0
  ],
- "OnGround": 1,
+ "OnGround": 0,
  "PortalCooldown": 0,
  "Pos": [
-  166.1849,
+  174.5594,
   7.0,
-  305.4625
+  252.5438
  ],
  "Rotation": [
-  80.3793,
-  -8.2118
+  -104.6223,
+  17.4447
  ],
  "Score": 28288,
- "SelectedItemSlot": 4,
+ "SelectedItemSlot": 0,
  "SleepTimer": 0,
  "SpawnAngle": 0.0,
  "SpawnDimension": "wraithon:sanctum_of_the_wraithon",
@@ -4854,10 +4895,10 @@
   "mayfly": 0,
   "walkSpeed": 0.1
  },
- "foodExhaustionLevel": 3.533,
+ "foodExhaustionLevel": 0.008,
  "foodLevel": 20,
  "foodSaturationLevel": 1.0,
- "foodTickTimer": 1,
+ "foodTickTimer": 5,
  "irons_spellbooks:magic_data": {
   "castingEquipmentSlot": "",
   "castingSpellId": "",
@@ -15174,7 +15215,7 @@
  "stun_shield": 0.0,
  "warden_spawn_tracker": {
   "cooldown_ticks": 0,
-  "ticks_since_last_warning": 10148,
+  "ticks_since_last_warning": 4147,
   "warning_level": 0
  }
 }
