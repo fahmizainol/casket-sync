@@ -811,7 +811,7 @@
      }
     },
     {
-     "amount": 240,
+     "amount": 250,
      "key": {
       "stack": {
        "item": "minecraft:string"
@@ -860,6 +860,15 @@
      "key": {
       "stack": {
        "item": "artifacts:crystal_heart"
+      },
+      "type": "beyonddimensions:stack_type/item"
+     }
+    },
+    {
+     "amount": 6,
+     "key": {
+      "stack": {
+       "item": "minecraft:red_nether_bricks"
       },
       "type": "beyonddimensions:stack_type/item"
      }
@@ -2749,7 +2758,7 @@
      }
     },
     {
-     "amount": 150,
+     "amount": 151,
      "key": {
       "stack": {
        "item": "minecraft:gold_nugget"
@@ -3041,6 +3050,15 @@
      }
     },
     {
+     "amount": 8,
+     "key": {
+      "stack": {
+       "item": "epicskills:ability_stone"
+      },
+      "type": "beyonddimensions:stack_type/item"
+     }
+    },
+    {
      "amount": 1,
      "key": {
       "stack": {
@@ -3102,6 +3120,15 @@
      "key": {
       "stack": {
        "item": "minecraft:netherite_upgrade_smithing_template"
+      },
+      "type": "beyonddimensions:stack_type/item"
+     }
+    },
+    {
+     "amount": 1,
+     "key": {
+      "stack": {
+       "item": "minecraft:nether_star"
       },
       "type": "beyonddimensions:stack_type/item"
      }
@@ -3288,7 +3315,7 @@
      }
     },
     {
-     "amount": 7,
+     "amount": 9,
      "key": {
       "stack": {
        "item": "tcrcore:retracement_stone"
@@ -3402,6 +3429,37 @@
      "key": {
       "stack": {
        "item": "fantasy_armor:moon_crystal"
+      },
+      "type": "beyonddimensions:stack_type/item"
+     }
+    },
+    {
+     "amount": 1,
+     "key": {
+      "stack": {
+       "item": "tcrcore:magic_katana",
+       "tag": {
+        "Damage": 0,
+        "Enchantments": [
+         {
+          "id": "minecraft:sharpness",
+          "lvl": 5
+         },
+         {
+          "id": "minecraft:knockback",
+          "lvl": 2
+         },
+         {
+          "id": "minecraft:fire_aspect",
+          "lvl": 2
+         },
+         {
+          "id": "minecraft:looting",
+          "lvl": 3
+         }
+        ],
+        "sheath": 0
+       }
       },
       "type": "beyonddimensions:stack_type/item"
      }
@@ -3715,7 +3773,7 @@
      }
     },
     {
-     "amount": 36,
+     "amount": 45,
      "key": {
       "stack": {
        "item": "minecraft:spider_eye"
@@ -3870,7 +3928,7 @@
      }
     },
     {
-     "amount": 230,
+     "amount": 245,
      "key": {
       "stack": {
        "item": "minecraft:rotten_flesh"
@@ -4426,6 +4484,15 @@
      }
     },
     {
+     "amount": 4,
+     "key": {
+      "stack": {
+       "item": "minecraft:nether_gold_ore"
+      },
+      "type": "beyonddimensions:stack_type/item"
+     }
+    },
+    {
      "amount": 1,
      "key": {
       "stack": {
@@ -4757,7 +4824,7 @@
      }
     },
     {
-     "amount": 581,
+     "amount": 582,
      "key": {
       "stack": {
        "item": "beyonddimensions:shattered_space_time_crystallization"
@@ -6077,7 +6144,7 @@
      }
     },
     {
-     "amount": 6,
+     "amount": 10,
      "key": {
       "stack": {
        "item": "tcrcore:rare_artifact_ticket"
@@ -6107,7 +6174,7 @@
      }
     },
     {
-     "amount": 306,
+     "amount": 309,
      "key": {
       "stack": {
        "item": "minecraft:bone"
@@ -6611,6 +6678,15 @@
      }
     },
     {
+     "amount": 1,
+     "key": {
+      "stack": {
+       "item": "tcrcore:ender_fragment"
+      },
+      "type": "beyonddimensions:stack_type/item"
+     }
+    },
+    {
      "amount": 5,
      "key": {
       "stack": {
@@ -6691,7 +6767,7 @@
      }
     },
     {
-     "amount": 31,
+     "amount": 34,
      "key": {
       "stack": {
        "item": "bosses_of_mass_destruction:soul_star"
@@ -7367,6 +7443,15 @@
      "amount": 1,
      "key": {
       "stack": {
+       "item": "artifacts:cloud_in_a_bottle"
+      },
+      "type": "beyonddimensions:stack_type/item"
+     }
+    },
+    {
+     "amount": 1,
+     "key": {
+      "stack": {
        "item": "aether:white_cape"
       },
       "type": "beyonddimensions:stack_type/item"
@@ -7674,7 +7759,7 @@
      }
     },
     {
-     "amount": 1,
+     "amount": 2,
      "key": {
       "stack": {
        "item": "minecraft:enchanted_book",
