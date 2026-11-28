@@ -10,7 +10,7 @@
      "id": "minecraft:milk_bucket"
     }
    ],
-   "Duration": 240,
+   "Duration": 244,
    "Id": 10,
    "ShowIcon": 1,
    "ShowParticles": 0,
@@ -18,18 +18,18 @@
   },
   {
    "Ambient": 0,
-   "Amplifier": 2,
+   "Amplifier": 7,
    "CurativeItems": [
     {
      "Count": 1,
      "id": "minecraft:milk_bucket"
     }
    ],
-   "Duration": 19,
-   "Id": 1,
+   "Duration": 446,
+   "Id": 21,
    "ShowIcon": 1,
    "ShowParticles": 0,
-   "forge:id": "minecraft:speed"
+   "forge:id": "minecraft:health_boost"
   },
   {
    "Ambient": 1,
@@ -40,7 +40,7 @@
      "id": "minecraft:milk_bucket"
     }
    ],
-   "Duration": 240,
+   "Duration": 249,
    "Id": 5,
    "ShowIcon": 1,
    "ShowParticles": 0,
@@ -54,12 +54,100 @@
    "Name": "irons_spellbooks:max_mana"
   },
   {
+   "Base": 1.0,
+   "Name": "attributeslib:arrow_damage"
+  },
+  {
    "Base": 0.0,
-   "Name": "minecraft:generic.luck"
+   "Name": "attributeslib:dodge_chance"
+  },
+  {
+   "Base": 0.0,
+   "Name": "minecraft:generic.knockback_resistance"
+  },
+  {
+   "Base": 1.5,
+   "Name": "attributeslib:crit_damage"
+  },
+  {
+   "Base": 0.0,
+   "Name": "epicfight:stun_armor"
+  },
+  {
+   "Base": 40.0,
+   "Name": "epicfight:weight"
   },
   {
    "Base": 1.0,
-   "Name": "attributeslib:arrow_damage"
+   "Name": "attributeslib:mining_speed"
+  },
+  {
+   "Base": 1.0,
+   "Modifiers": [
+    {
+     "Amount": 4.0,
+     "Name": "artifacts:power_glove_attack_damage_bonus",
+     "Operation": 0,
+     "UUID": [
+      308939635,
+      -1374337428,
+      -1487198021,
+      -702737548
+     ],
+     "UUID_str": "126a0b73-ae15-466c-a75b-28bbd61d1374"
+    },
+    {
+     "Amount": 3.0,
+     "Name": "effect.minecraft.strength 0",
+     "Operation": 0,
+     "UUID": [
+      1686990948,
+      1784696665,
+      -1967209790,
+      980277161
+     ],
+     "UUID_str": "648d7064-6a60-4f59-8abe-c2c23a6dd7a9"
+    }
+   ],
+   "Name": "minecraft:generic.attack_damage"
+  },
+  {
+   "Base": 0.1,
+   "Name": "minecraft:generic.movement_speed"
+  },
+  {
+   "Base": 15.0,
+   "Modifiers": [
+    {
+     "Amount": 5.6,
+     "Name": "stamina_boost",
+     "Operation": 0,
+     "UUID": [
+      289739801,
+      427885108,
+      305402420,
+      1450744508
+     ],
+     "UUID_str": "11451419-1981-0234-1234-123456789abc"
+    }
+   ],
+   "Name": "epicfight:staminar"
+  },
+  {
+   "Base": 0.5,
+   "Name": "epicfight:impact"
+  },
+  {
+   "Base": 0.0,
+   "Name": "attributeslib:creative_flight"
+  },
+  {
+   "Base": 1.0,
+   "Name": "epicfight:max_strikes"
+  },
+  {
+   "Base": 0.0,
+   "Name": "minecraft:generic.luck"
   },
   {
    "Base": 4.0,
@@ -101,41 +189,29 @@
       1450744508
      ],
      "UUID_str": "11451419-1981-0234-1234-123456789abc"
+    },
+    {
+     "Amount": 32.0,
+     "Name": "effect.minecraft.health_boost 7",
+     "Operation": 0,
+     "UUID": [
+      1567558562,
+      294012588,
+      -1198078436,
+      1559140812
+     ],
+     "UUID_str": "5d6f0ba2-1186-46ac-b896-c61c5cee99cc"
     }
    ],
    "Name": "minecraft:generic.max_health"
   },
   {
    "Base": 0.0,
-   "Name": "attributeslib:dodge_chance"
-  },
-  {
-   "Base": 0.0,
-   "Name": "minecraft:generic.knockback_resistance"
-  },
-  {
-   "Base": 1.5,
-   "Name": "attributeslib:crit_damage"
-  },
-  {
-   "Base": 0.0,
-   "Name": "epicfight:stun_armor"
-  },
-  {
-   "Base": 0.0,
    "Name": "minecraft:generic.armor_toughness"
-  },
-  {
-   "Base": 40.0,
-   "Name": "epicfight:weight"
   },
   {
    "Base": 3.0,
    "Name": "forge:entity_reach"
-  },
-  {
-   "Base": 1.0,
-   "Name": "attributeslib:mining_speed"
   },
   {
    "Base": 0.08,
@@ -146,86 +222,12 @@
    "Name": "forge:step_height_addition"
   },
   {
-   "Base": 1.0,
-   "Modifiers": [
-    {
-     "Amount": 4.0,
-     "Name": "artifacts:power_glove_attack_damage_bonus",
-     "Operation": 0,
-     "UUID": [
-      308939635,
-      -1374337428,
-      -1487198021,
-      -702737548
-     ],
-     "UUID_str": "126a0b73-ae15-466c-a75b-28bbd61d1374"
-    },
-    {
-     "Amount": 3.0,
-     "Name": "effect.minecraft.strength 0",
-     "Operation": 0,
-     "UUID": [
-      1686990948,
-      1784696665,
-      -1967209790,
-      980277161
-     ],
-     "UUID_str": "648d7064-6a60-4f59-8abe-c2c23a6dd7a9"
-    }
-   ],
-   "Name": "minecraft:generic.attack_damage"
-  },
-  {
    "Base": 0.0,
    "Name": "minecraft:generic.armor"
   },
   {
-   "Base": 0.1,
-   "Modifiers": [
-    {
-     "Amount": 0.6,
-     "Name": "effect.minecraft.speed 2",
-     "Operation": 2,
-     "UUID": [
-      -1850824106,
-      929776792,
-      -1822740609,
-      1745290805
-     ],
-     "UUID_str": "91aeaa56-376b-4498-935b-2f7f68070635"
-    }
-   ],
-   "Name": "minecraft:generic.movement_speed"
-  },
-  {
-   "Base": 15.0,
-   "Modifiers": [
-    {
-     "Amount": 5.6,
-     "Name": "stamina_boost",
-     "Operation": 0,
-     "UUID": [
-      289739801,
-      427885108,
-      305402420,
-      1450744508
-     ],
-     "UUID_str": "11451419-1981-0234-1234-123456789abc"
-    }
-   ],
-   "Name": "epicfight:staminar"
-  },
-  {
-   "Base": 0.5,
-   "Name": "epicfight:impact"
-  },
-  {
    "Base": 0.0,
-   "Name": "attributeslib:creative_flight"
-  },
-  {
-   "Base": 1.0,
-   "Name": "epicfight:max_strikes"
+   "Name": "cataclysm:additional_critical_damage"
   }
  ],
  "BalmData": {},
@@ -611,9 +613,11 @@
     }
    ]
   },
-  "efn:original_skill_memory": {},
+  "efn:original_skill_memory": {
+   "DODGE": "efn:efn_step"
+  },
   "epicfight:skill_cap": {
-   "dodge": "efn:efn_step",
+   "dodge": "efn:yamato_step",
    "efn_sekiro": "efn:mortal_blade",
    "guard": "efn:efn_parry",
    "judgmentcut_end": "efn:judgementcutend",
@@ -1335,8 +1339,8 @@
   },
   "invincible:invincible_entity": {},
   "invincible:invincible_player": {
-   "currentDataNodeId": 1,
-   "currentLogicNodeId": 212
+   "currentDataNodeId": 43,
+   "currentLogicNodeId": 43
   },
   "lost_aether_content:player_capability": {
    "InKingFight": 0,
@@ -4328,11 +4332,14 @@
    "vehicles": []
   },
   "last_send_time": 0,
+  "quark:trying_crawl": 0,
+  "ua_mn_tabi_last_dash": 3483693,
+  "ua_rs_active_until": 3483624,
   "ua_rs_bonus": 0.0,
   "ua_rs_continuous": 0
  },
- "Health": 37.0,
- "HurtByTimestamp": 0,
+ "Health": 69.0,
+ "HurtByTimestamp": 33975,
  "HurtTime": 0,
  "Inventory": [
   {
@@ -4424,7 +4431,7 @@
     ],
     "KillCount": 9,
     "RepairCost": 31,
-    "TotalDamage": 63994.0742,
+    "TotalDamage": 64165.2617,
     "kusabimaru_sheath": 0
    }
   },
@@ -4835,16 +4842,16 @@
  "OnGround": 1,
  "PortalCooldown": 0,
  "Pos": [
-  150.8222,
+  157.6096,
   7.0,
-  302.4312
+  318.0139
  ],
  "Rotation": [
-  -54.7703,
-  -2.7676
+  168.0617,
+  -11.3539
  ],
  "Score": 28288,
- "SelectedItemSlot": 0,
+ "SelectedItemSlot": 1,
  "SleepTimer": 0,
  "SpawnAngle": 0.0,
  "SpawnDimension": "wraithon:sanctum_of_the_wraithon",
@@ -4872,7 +4879,7 @@
   "mayfly": 0,
   "walkSpeed": 0.1
  },
- "foodExhaustionLevel": 0.0,
+ "foodExhaustionLevel": 2.727,
  "foodLevel": 20,
  "foodSaturationLevel": 1.0,
  "foodTickTimer": 0,
@@ -15192,7 +15199,7 @@
  "stun_shield": 0.0,
  "warden_spawn_tracker": {
   "cooldown_ticks": 0,
-  "ticks_since_last_warning": 11526,
+  "ticks_since_last_warning": 5525,
   "warning_level": 0
  }
 }
